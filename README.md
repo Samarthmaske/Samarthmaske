@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Samarth Maske
 
 ## About Me
-I'm a BTech Data Science student at DYP Institute, passionate about building scalable data solutions and exploring emerging technologies. Currently in my 3rd year, I'm actively working on projects in machine learning, data engineering, and full-stack development.
+I'm a BTech Data Science student at DYP Institute, passionate about building scalable data solutions and exploring emerging technologies. Currently in my 4rd year, I'm actively working on projects in machine learning, data engineering, and full-stack development.
 
 ### 🎯 Goals
 - 🚀 Secure a competitive data engineering/ML internship
