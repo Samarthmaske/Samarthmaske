@@ -5,7 +5,6 @@ I'm a BTech Data Science student at DYP Institute, passionate about building sca
 
 ### 🎯 Goals
 - 🚀 Secure a competitive data engineering/ML internship
-- 📚 Preparing for MTech admission (Data Science)
 - 🏆 Achieving 4.0 GPA in final semesters
 - 🤝 Contributing to impactful open-source projects
 
